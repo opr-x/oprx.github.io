@@ -14,7 +14,7 @@ OprX系列
 
 1、oR稳定系列
 
-* 源于[官方OpenWRT最新稳定发行版](https://github.com/openwrt/openwrt)的OprX_oR系列。[下载地址1](https://pan.oprx.top)l) +++++  [下载地址2](https://pan.oprx.top)
+* 源于[官方OpenWRT最新稳定发行版](https://github.com/openwrt/openwrt)的OprX_oR系列。[下载地址1](https://pan.oprx.top) +++++  [下载地址2](https://pan.oprx.top)
 
 OprX提醒
 -------------------------------------------------------------------
