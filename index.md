@@ -12,17 +12,9 @@ OprX系列
 
 根据OpenWRT的分支，OprX提供3个系列:
 
-1、eS最新系列：
+1、oR稳定系列
 
-* 源于[Lean大神的LEDE源码](https://github.com/coolsnowwolf/lede)的OprX_eS系列。[下载地址1](https://www.123pan.com/s/Nzv9-hM2od.html)  +++++  [下载地址2](https://pan.oprx.top)
-
-2、oR稳定系列
-
-* 源于[官方OpenWRT最新稳定发行版](https://github.com/openwrt/openwrt)的OprX_oR系列。[下载地址1](https://www.123pan.com/s/Nzv9-3M2od.html) +++++  [下载地址2](https://pan.oprx.top)
-
-3、oP超前系列
-
-* 源于[官方OpenWRT最新稳定分支](https://github.com/openwrt/openwrt)的OprX_oP系列。[下载地址1](https://www.123684.com/s/Nzv9-UIOod) +++++  [下载地址2](https://pan.oprx.top) 
+* 源于[官方OpenWRT最新稳定发行版](https://github.com/openwrt/openwrt)的OprX_oR系列。[下载地址1](https://pan.oprx.top)l) +++++  [下载地址2](https://pan.oprx.top)
 
 OprX提醒
 -------------------------------------------------------------------
